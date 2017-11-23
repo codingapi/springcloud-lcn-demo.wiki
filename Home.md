@@ -90,7 +90,7 @@ CREATE TABLE `t_test` (
 		<dependency>
 			<groupId>com.codingapi</groupId>
 			<artifactId>transaction-springcloud</artifactId>
-			<version>1.0.0</version>
+			<version>4.0.0</version>
 			<exclusions>
 				<exclusion>
 					<groupId>org.slf4j</groupId>
@@ -102,7 +102,7 @@ CREATE TABLE `t_test` (
 		<dependency>
 			<groupId>com.codingapi</groupId>
 			<artifactId>tx-plugins-db</artifactId>
-			<version>1.0.0</version>
+			<version>4.0.0</version>
 			<exclusions>
 				<exclusion>
 					<groupId>org.slf4j</groupId>
